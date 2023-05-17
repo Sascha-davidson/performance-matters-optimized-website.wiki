@@ -1,0 +1,1 @@
+We hebben een gezamenlijke wiki geschreven, deze kan je lezen op: https://github.com/luukbrauckmann/sprint-10-leertaak/wiki
